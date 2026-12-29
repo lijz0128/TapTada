@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf7ef">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Find practical iPhone shortcuts, try simple tools and keep your favorite ways to do everyday tasks. Explore TapTada in your browser.">
+<title>TapTada · Same phone. New tricks.</title>
+<link rel="icon" href="assets/tada.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5 M5 5h14v14"/></symbol>
+ <symbol id="go" viewBox="0 0 24 24"><path d="M3 12H21m-8-8 8 8-8 8"/></symbol>
+ <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m8-8-8 8 8 8"/></symbol>
+ <symbol id="heart" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.5L5 21Z"/></symbol>
+ <symbol id="return" viewBox="0 0 24 24"><path d="M9 4 3 10l6 6M4 10h10a6 6 0 0 1 0 12h-2"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12H22"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path stroke-width="2.5" fill="currentColor" d="M6 4v16l13-8z"/></symbol>
+ <symbol id="fold" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="M4 12l5 5 11-11"/></symbol>
+ <symbol id="mobile" viewBox="0 0 24 24"><rect x="5" y="1.5" width="14" height="21" rx="4"/><path d="M10 4h4m-3 15.5h2"/></symbol>
+ <symbol id="read" viewBox="0 0 24 24"><path d="M3 5q3-2 9 0 5-2 9 0v15q-4-2-9 0-4-2-9 0ZM12 5v15"/></symbol>
+ <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+ <symbol id="star" viewBox="0 0 32 32"><path d="M16 1C16 10 20 15 31 16C21 17 17 20 16 31C14 20 12 18 1 16C11 15 14 11 16 1Z" fill="currentColor" stroke="none"/></symbol>
+</svg>
+<a href="#discover" class="skip-link" data-zh="前往卡片体验">Skip to the cards</a>
+<header class="top shell" id="home">
+ <a class="brand" href="#home"><img src="assets/tada.png" alt="" width="45" height="45">TapTada</a>
+ <nav aria-label="Sections" id="navigation">
+  <a href="#tour" data-zh="产品体验">App tour</a><a href="#approach" data-zh="设计思路">Our approach</a><a href="#faq" data-zh="常见问题">FAQ</a>
+ </nav>
+ <div class="right">
+  <button id="language" class="lang"><svg><use href="#globe"/></svg><span data-zh="EN">中文</span></button>
+  <button class="pill play-link" data-show="film"><svg><use href="#play"/></svg><span data-zh="看演示">Watch demo</span></button>
+  <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="navigation" aria-label="Menu" data-label="导航"><svg><use href="#menu"/></svg></button>
+ </div>
+</header>
+<main>
+<section class="hero shell" aria-labelledby="claim">
+ <div class="words">
+  <div class="kicker"><svg><use href="#mobile"/></svg><span data-zh="发现 iPhone 快捷指令的妙用">Shortcuts for iPhone</span></div>
+  <h1 id="claim"><span data-zh="还是这台手机，">Same phone.</span><br><em><span data-zh="多了新本事。">New tricks.</span><svg viewBox="0 0 438 28" preserveAspectRatio="none" aria-hidden="true"><path d="M5 21Q130 -3 304 6Q404 10 433 16Q222 6 84 24" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg></em></h1>
+  <p class="intro" data-zh="用卡片发现 iPhone 的新用法。当场试试，顺手就留着。">Find a shortcut for the little things you keep doing. Try it, make it yours, and keep it for next time.</p>
+  <div class="actions">
+   <button id="try" class="pill big"><span data-zh="试试这招">Try this trick</span><svg><use href="#up"/></svg></button>
+   <button id="collection" class="kept"><svg><use href="#heart"/></svg><span data-zh="我的收藏">Saved</span><b id="count">0</b></button>
+  </div>
+  <p class="note" data-zh="网页体验 · 无需登录 · 在本机处理">Browser demo · No sign-up · Runs on your device</p>
+ </div>
+ <div class="stage" id="discover" role="region" aria-label="Interactive trick cards" data-label="互动卡片">
+  <div class="demoWrap">
+   <svg class="ink sparkle" viewBox="0 0 84 72" aria-hidden="true"><path d="M35 1C30 23 35 33 60 36C37 37 32 44 28 70C27 44 25 37 1 33C23 32 30 24 35 1ZM72 0Q71 14 84 15Q72 16 70 29Q70 15 58 14Q71 13 72 0Z"/></svg>
+   <svg class="ink dash" viewBox="0 0 80 80" aria-hidden="true"><path d="M12 37 15 5m14 41 29-31M40 60l30-4" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>
+   <div id="stack" class="stack" tabindex="-1"></div>
+   <div class="scribble" aria-hidden="true"><span data-zh="左右划划看">Swipe me!</span><svg viewBox="0 0 95 67"><path d="M10 7 Q9 40 39 29C62 19 29 -1 31 28Q33 53 86 55M75 43l12 12-16 6"/></svg></div>
+  </div>
+  <div class="deck-controls">
+   <button id="skip"><svg><use href="#back"/></svg><span data-zh="略过">Skip</span></button>
+   <button id="undo" aria-label="Undo last swipe" data-label="撤销刚才的滑动" disabled><svg><use href="#return"/></svg></button>
+   <button id="save"><span data-zh="收藏">Save</span><svg><use href="#heart"/></svg></button>
+  </div>
+  <p class="sr" id="announce" role="status" aria-live="polite"></p>
+ </div>
+</section>
+
+<section class="wash" id="tour">
+ <div class="tour shell">
+  <div class="showroom">
+   <div class="device"><img id="screen" src="media/discover.webp" width="796" height="1731" alt="TapTada on an iPhone simulator"></div>
+   <svg class="ink blast" viewBox="0 0 93 104" aria-hidden="true"><path d="M43 99Q18 65 47 32L69 7M44 99C-2 81 7 41 31 62S4 108 6 78M64 98L90 83M65 72L84 44" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
+   <svg class="ink flare" viewBox="0 0 32 32" aria-hidden="true"><use href="#star"/></svg>
+   <button class="walkArrow prev" data-label="上一步" aria-label="Previous step"><svg><use href="#back"/></svg></button>
+   <button class="walkArrow next" data-label="下一步" aria-label="Next step"><svg><use href="#go"/></svg></button>
+   <div class="shot-label" data-zh="1.0（1280）· iOS 模拟器截图">MVP 1.0 (1280) · iOS Simulator</div>
+  </div>
+  <div class="tourText">
+   <p class="kicker"><svg><use href="#star"/></svg><span data-zh="走进 TapTada">Inside the app</span></p>
+   <h2 data-zh="今天试一次，明天少几步。">Try it once. Keep it handy.</h2>
+   <div id="stages" class="stages" role="group" aria-label="Tour steps" data-label="产品步骤"></div>
+   <div id="digest" aria-live="polite"></div>
+   <button class="textButton" data-show="film"><svg><use href="#play"/></svg><span data-zh="观看 App 实际操作">Watch the app in use</span></button>
+  </div>
+ </div>
+</section>
+
+<section class="shell approach" id="approach">
+ <div class="reason">
+  <div><p class="kicker"><svg><use href="#star"/></svg><span data-zh="我们的起点">Why TapTada</span></p>
+  <h2 data-zh="“不就是发张截图吗？”">“I just wanted to share a screenshot.”</h2></div>
+  <div class="aside"><p data-zh="一张用来发给朋友的座位图，几个月后还躺在我的相册里。后来我把轻点背面设为截屏并复制。想存的照常截，临时用的直接粘贴就好。">I sent a seating chart to a friend. Months later, it was still in my camera roll. Then I set up Back Tap to copy a screenshot. Now I can paste it into a chat and save only the ones I want.</p>
+  <p data-zh="我们把这些藏在日常里的办法做成了卡片。你只用说出哪一步麻烦，或先看看别人怎么解决。">That tiny change made us wonder what else our phones could do. TapTada puts those ideas on cards so you can recognize a problem before you know what to search for.</p>
+  <button data-show="story" class="textButton"><span data-zh="从对话原型到今天的产品">How we built it</span><svg><use href="#up"/></svg></button></div>
+ </div>
+</section>
+
+<section class="shell faq" id="faq">
+ <div><p class="kicker"><svg><use href="#star"/></svg><span data-zh="常见问题">FAQ</span></p>
+ <h2 data-zh="你可能想问">Good to know.</h2></div>
+ <div id="answers"></div>
+</section>
+</main>
+<footer><div class="shell footer">
+ <div class="last"><a class="brand" href="#home"><img src="assets/tada.png" alt="" width="48" height="48">TapTada</a><span>Same phone. New tricks.</span></div>
+ <div class="footLinks"><button data-show="privacy" data-zh="网页隐私">Web privacy</button><button data-show="story" data-zh="项目简介">Project notes</button><a href="#home"><span data-zh="回到顶部">Back to top</span> ↑</a></div>
+ <small data-zh="© 2026 TapTada 团队 · iPhone 内部体验版，暂未上架。">© 2026 TapTada Team · iPhone MVP in private testing.</small>
+ </div></footer>
+<dialog id="panel" aria-labelledby="panelTitle"><div class="sheet">
+ <div class="sheetHead"><span id="eyebrow"></span><button id="exit" aria-label="Close" data-label="关闭"><svg><use href="#close"/></svg></button></div>
+ <div id="body"></div>
+</div></dialog>
+<div id="snack" role="status"></div>
+<script src="samples.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
