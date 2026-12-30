@@ -8,7 +8,7 @@
 
 iPhone 内部体验版 · 中文 App 界面 · 中英文网页和讲解视频 · 暂未上架
 
-[一分钟 iPhone 日常小调查](https://iphone-habits.fair-tern-3540.chatgpt.site/?src=github&lang=zh) · 限年满 18 岁 · 没用过快捷指令也欢迎 · 北京时间 2026 年 12 月 30 日 16:30 截止
+[一分钟 iPhone 日常小调查](https://iphone-habits.fair-tern-3540.chatgpt.site/?src=github&lang=zh) · 限年满 18 岁 · 没用过快捷指令也欢迎 · 北京时间 2026 年 12 月 31 日 16:30 截止
 
 ## 半分钟看一个可以核验的结果
 

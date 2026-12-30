@@ -8,7 +8,7 @@
 
 An iPhone app in private testing. The interface is in Chinese. The product tour and browser examples are available in English and Chinese.
 
-[One-minute iPhone habits survey](https://iphone-habits.fair-tern-3540.chatgpt.site/?src=github&lang=en) · Ages 18+ · No Shortcuts experience needed · Closes 30 Dec 2026, 08:30 UTC
+[One-minute iPhone habits survey](https://iphone-habits.fair-tern-3540.chatgpt.site/?src=github&lang=en) · Ages 18+ · No Shortcuts experience needed · Closes 31 Dec 2026, 08:30 UTC
 
 ## See one result for yourself
 

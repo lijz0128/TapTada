@@ -225,7 +225,7 @@ function render(){
   const invitationId='habits-study';
   const note=document.querySelector('.hero .note');
   el(invitationId)?.remove();
-  if(note && Date.now()<Date.parse('2026-12-30T08:30:00Z')){
+  if(note && Date.now()<Date.parse('2026-12-31T08:30:00Z')){
     const link=document.createElement('a');
     link.id=invitationId;
     link.href='https://iphone-habits.fair-tern-3540.chatgpt.site/?src=site&lang='+t('en','zh');
