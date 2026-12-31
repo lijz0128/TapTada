@@ -222,19 +222,6 @@ function render(){
   labels.forEach(([n,en,cn])=>n.setAttribute('aria-label',t(en,cn)));
   el('language').setAttribute('aria-label',t('切换到中文','Switch to English'));
   el('navigation').setAttribute('aria-label',t('Sections','导航'));
-  const invitationId='habits-study';
-  const note=document.querySelector('.hero .note');
-  el(invitationId)?.remove();
-  if(note && Date.now()<Date.parse('2026-12-31T08:30:00Z')){
-    const link=document.createElement('a');
-    link.id=invitationId;
-    link.href='https://iphone-habits.fair-tern-3540.chatgpt.site/?src=site&lang='+t('en','zh');
-    link.rel='noopener noreferrer';
-    link.target='_blank';
-    link.style.cssText='display:block;color:var(--plum);text-decoration:underline;text-underline-offset:3px;padding:11px 0 7px;font-weight:600;font-size:14px;line-height:1.45';
-    link.textContent=t('1-minute iPhone habits survey · Ages 18+','iPhone 日常小调查 · 约 1 分钟 · 限 18 岁以上');
-    note.append(link);
-  }
   el('stages').innerHTML=tour.map(([,title,desc],i)=>'<button class="step"><i>'+(i+1)+'</i><span><strong>'+t(...title)+'</strong><span>'+t(...desc)+'</span></span>'+icon('fold')+'</button>').join('');
   all('#stages button').forEach((b,i)=>b.onclick=()=>selectStep(i));selectStep(step);
   const opened=all('#answers details').map(e=>e.open);
